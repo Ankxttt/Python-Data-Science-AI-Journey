@@ -760,6 +760,51 @@
 # r1.validate_marks1(90)
 # print(r1.show_marks())
 
+#Ex:
+class student:
+    def __init__(self, name, branch, marks):
+        self.__name = name
+        self.__branch = branch
+        self.__marks = marks
+
+    def __show_detail(self):
+        print("My name is",self.__name,"\nI read in",self.__branch,"\nand my marks is :",self.__marks)
+
+    def __update_value(self, value):
+        if 0 < value <= 100:
+            self.__marks = value
+            print("marks updated successfully...")
+
+        else:
+            print("Invalid marks...")
+
+    def new_marks(self, new_marks):
+        self.__update_value(new_marks)
+
+    def show_marks(self):
+        print("new marks :",self.__marks)
+
+    def show_info(self):
+        self.__show_detail()    
+        
+
+s1 = student("ankit", "cse", 90)
+
+s1.new_marks(18)
+s1.show_marks()
+s1.show_info()
+
+
+
+
+
+
+
+
+
+
+
+
 #polymorphism: It's came from greek word poly which means 'many' and morphus mean 'form' that means,it has ability to take many form.
 # In oops, Same methods, function and operators can perform different operations based on the object, data in which we used it.
 # it has many forms like: operator over loading, built-in functions, method overloading, method overriding, dunder functions, duck typing.
@@ -789,35 +834,35 @@
 # vehicle_start(truck())         # this is common approach to achieve polymorhic behaviour in oops.
 
 #Ex: perform method overriding with the concept of inheritance to achieve polymorphic behaviour.
-class Vehicle:
+# class Vehicle:                       # we create base class vehicle with start method().
 
-    def vehicle_start(self):
-        print("vehicle started...")
+#     def vehicle_start(self):
+#         print("vehicle started...")        # start method() to start vehicle.
 
-class car(Vehicle):
+# class car(Vehicle):                # then we create derived class and inherit attri. and method from parentclass.
 
-    def car_start(self):
-        print("car engine started...")
+#     def car_start(self):
+#         print("car engine started...")
 
-class bike(Vehicle):
+# class bike(Vehicle):              
 
-    def bike_start(self):
-        print("bike started...")
+#     def bike_start(self):
+#         print("bike started...")
 
-class electric(Vehicle):
+# class electric(Vehicle):
 
-    def electric_start(self):
-        print("electric engine started...")
+#     def electric_start(self):
+#         print("electric engine started...")
 
-v1 = Vehicle()
-c1 = car()
-b1 = bike()
-e1 = electric()
+# v1 = Vehicle()                            
+# c1 = car()
+# b1 = bike()
+# e1 = electric()
 
-e1.electric_start()
-c1.car_start()
-b1.bike_start()
-v1.vehicle_start()
+# e1.electric_start()
+# c1.car_start()
+# b1.bike_start()
+# v1.vehicle_start()
 
 
 #Ex: this is a common approach to use (+) operator without concept of inheritance.

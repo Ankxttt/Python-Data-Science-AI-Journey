@@ -74,6 +74,9 @@
 # str = "My name is ankit kumar and i am from patna"
 # print(str.endswith("tna")) #return true if string ends with substring
 
+# str = "i am learning python"
+# print(str.capitalize())  #it doesn't make changes on the string.
+# print(str)
 
 # str = "my name is ankit kumar"
 # str = str.capitalize()  #It make changes on the orginal string
@@ -85,13 +88,39 @@
 # str = "python is very important and very advance programming language"
 # print(str.find("very")) #give the position or first index of its first occurrence
 
+#Ex:
+# str = "now ai model which based on python language are slowly converting into rust language because at large-scale data model become slow are compared to the rust"
+# print(str.find("into"))
+
 # str = "python is an high level and easy programming language"
 # print(str.count("n")) #give the no. of occurrence of the substr in string
+
+sentence = "coding is fun in python."
+print(sentence.replace("fun", "awesome"))
+print(sentence.find("python"))
+
+
+
+
+
+
+
+# name = "ankit kumar"
+# first = name[0]
+# second = name[-1]
+
+# print("first element :", first)
+# print("second element :", second)
+# print(len(name))
+
+# name = "ankit kumar"
+# age = "27"
+# print("my name is {} and i am {} years old.".format(name, age)) # format string in single line of code.
+# print(f"my name is {name} and i am {age} years old.")
 
 # name = input("enter the name: ")
 # print("welocme:",name)
 # print(len(name))  # wap to input the name and find its length
-
 
 # str = "the prize of $ is $95.90"
 # print(str.count("$")) # wap to find the occurrence of $ in the string
@@ -226,12 +255,13 @@
 #         print(j, end=" ")
 #     print()
 
-# """
-#      *
-#     * *
-#    * * *   
-#   * * * *
-# * * * * * *   
+#"""
+#        *
+#       * *
+#      * * *
+#     * * * *   
+#    * * * * *
+#   * * * * * *   
 # """
 
 # n = 6
@@ -581,22 +611,18 @@
 # except ValueError as e :
 #     print("error :", e)
 #Ex: using try, except, with raise a custom error:
-while True:
-    try:
-        value = input("enter the value ( 3-5 or quiet) :")
+# while True:
+#     try:
+#         value = input("enter the value ( 3-5 or quiet) :")
 
-        if value.lower == "quiet" :
-            print("program ended successfully.")
+#         if value.lower == "quiet" :
+#             print("program ended successfully.")
 
-            value = int(value)
+#             value = int(value)
 
-        if  value > 3 or value < 5:
-            raise ValueError("entered the value between 3 and 5.")
+#         if  value > 3 or value < 5:
+#             raise ValueError("entered the value between 3 and 5.")
 
-        print("you entered :", value)        
-    except ValueError as e:
-        print("Error :", e)
-
-
-
-
+#         print("you entered :", value)        
+#     except ValueError as e:
+#         print("Error :", e)
