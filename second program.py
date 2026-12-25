@@ -95,15 +95,21 @@
 # str = "python is an high level and easy programming language"
 # print(str.count("n")) #give the no. of occurrence of the substr in string
 
-sentence = "coding is fun in python."
-print(sentence.replace("fun", "awesome"))
-print(sentence.find("python"))
+# sentence = "coding is fun in python."
+# print(sentence.replace("fun", "awesome"))
+# print(sentence.find("python"))
 
+# str1 = "ank"
+# str2 = "it-kunar"
+# print(str1 + str2) # concatenation of two strings to make new string.
 
+# num = [12, 45, 67, 23, 35]
 
+# first = num[0]
+# third = num[2]
 
-
-
+# print("first element:", first)
+# print("third element:", third)
 
 # name = "ankit kumar"
 # first = name[0]
@@ -131,7 +137,6 @@ print(sentence.find("python"))
 #     print("please stop")
 # if(Light == ("green")):
 #     print("you can go")
-
 
 # age = 27
 

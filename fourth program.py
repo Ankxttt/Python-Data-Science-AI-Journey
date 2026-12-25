@@ -761,48 +761,38 @@
 # print(r1.show_marks())
 
 #Ex:
-class student:
-    def __init__(self, name, branch, marks):
-        self.__name = name
-        self.__branch = branch
-        self.__marks = marks
+# class student:
+#     def __init__(self, name, branch, marks):
+#         self.__name = name
+#         self.__branch = branch
+#         self.__marks = marks
 
-    def __show_detail(self):
-        print("My name is",self.__name,"\nI read in",self.__branch,"\nand my marks is :",self.__marks)
+#     def __show_detail(self):
+#         print("My name is",self.__name,"\nI read in",self.__branch,"\nand my marks is :",self.__marks)
 
-    def __update_value(self, value):
-        if 0 < value <= 100:
-            self.__marks = value
-            print("marks updated successfully...")
+#     def __update_value(self, value):
+#         if 0 < value <= 100:
+#             self.__marks = value
+#             print("marks updated successfully...")
 
-        else:
-            print("Invalid marks...")
+#         else:
+#             print("Invalid marks...")
 
-    def new_marks(self, new_marks):
-        self.__update_value(new_marks)
+#     def new_marks(self, new_marks):
+#         self.__update_value(new_marks)
 
-    def show_marks(self):
-        print("new marks :",self.__marks)
+#     def show_marks(self):
+#         print("new marks :",self.__marks)
 
-    def show_info(self):
-        self.__show_detail()    
+#     def show_info(self):
+#         self.__show_detail()    
         
 
-s1 = student("ankit", "cse", 90)
+# s1 = student("ankit", "cse", 90)
 
-s1.new_marks(18)
-s1.show_marks()
-s1.show_info()
-
-
-
-
-
-
-
-
-
-
+# s1.new_marks(18)
+# s1.show_marks()
+# s1.show_info()
 
 
 #polymorphism: It's came from greek word poly which means 'many' and morphus mean 'form' that means,it has ability to take many form.
@@ -903,9 +893,3 @@ s1.show_info()
 # vehicle_show(Car())
 # vehicle_show(Bike())
 # vehicle_show(Truck())
-
-
-
-
-
-
