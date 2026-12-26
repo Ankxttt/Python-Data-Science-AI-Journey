@@ -345,7 +345,7 @@
 
 #     data = list(reader)      # we store csv dictreader in data variable.
 
-# with open("conveted.json", "w")as jsonfile:    # this method is used to create a json file with csc data which is converted into it.
+# with open("conveted.json", "w")as jsonfile:    # this method is used to create a json file with csv data which is converted into it.
 #     json.dump(data, jsonfile, indent=4)
 
 #     print("csv converted into json successfully...")

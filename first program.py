@@ -178,3 +178,209 @@
 # vote = ("yes", "no") [age <= 18]
 # print(vote)
 
+# while True :
+#     print("hello world")
+
+# count = 1
+# while count <= 5:
+#     print(count)
+#     count +=1
+
+# print("loop ended")
+
+# i = 5
+# while i < 6 :
+#     print("hello")
+#     i -= 1
+
+# print("loop ended")
+
+# count = 1
+# while count <= 100 :   #wap to print no. from 1 to 100.
+#     print(count)
+#     count += 1
+
+# i = 1
+# while i <= 10 :
+#     print(3 * i) # wap to print multplication of 3.
+#     i += 1
+
+# i = 100
+# while i >= 1 :  # wap to print no. from 100 to 1.
+#     print(i)
+#     i -= 1
+
+# nums = [1, 3, 5, 9, 29, 68, 92, 100]
+
+# idx = 0
+# while idx < len(nums):  # wap to to print the element from the list while using the loop. 
+#     print(nums[idx])
+#     idx += 1
+
+# nums = int(input("enter the number :"))
+
+# i = 1
+# while i <= 10:  # wap to print the multiplication of the no. given the user.
+#     print(nums*i)
+#     i += 1
+
+# info = [1, 34, 56, 78, 91, 100]
+
+# i = 0
+# while i < len(info): # wap to print the element from the list using loop.
+#     print(info[i])
+#     i += 1
+
+# nums = (1, 23, 45, 56, 78, 98, 100)
+
+# x = 56
+
+# i = 0 
+# while i < len(nums) :
+#     if(nums[i] == x):
+#         print("element found at idx :", i) # wap to find the element from the tupple using loop.
+#     else :
+#         print("finding...")
+
+#     i += 1
+
+# i = 0
+# while i <= 5 :
+#     print(i)
+#     if (i == 3): # using a break statement in the loop.
+#         break
+#     i += 1
+
+# print("end of loop")
+
+# i = 0
+# while i <= 19 :
+#     print(i)
+
+#     if (i == 15) :
+#         break
+#     i += 1
+
+# print("end the loop")
+
+# i = 0
+# while i <= 10:
+#     if(i % 3 == 0):
+#         i += 1
+#         continue  # continue statment used to skip the current iteration and move to the next iteration in loop.
+#     print(i)
+#     i += 1
+
+# i = 0
+# while i <= 10:
+#     if (i % 2 == 0):
+#          i += 1
+#          continue  #continue statment is used to skip the current iteration and move to the next iteration in the loop.
+#     print(i)
+#     i += 1
+
+# print("end of loop")
+
+
+# count = 0
+# while count <= 5: # while loop condition is used to print no. from 0 to 5 , according to the condition. 
+#     print(count)
+#     count += 1
+
+# i = 1
+# while i <= 1000:
+#     print("hello", i) #
+#     i += 1
+
+# i = 1
+# while i <= 10: # print no. from 1 to 10. 
+#     print(i)
+#     i += 1
+
+# print("loop ended")
+
+# count = [1, 2, 45, 15, 46, 77, 89, 91, 100]
+
+# idx = 0
+# while idx < len(count):
+#     print(count[idx])
+#     idx += 1
+
+# nums = (1, 23, 45, 56, 67, 87, 99, 100)
+
+# x = 87
+
+# i = 0
+# while i < len(nums) :
+#     if(nums[i] == x) :
+#         print("element found at i :", i)
+
+#     else :
+#         print("finding...")
+#     i += 1
+
+# i = 1
+# while i <= 10:
+#     print(i)
+#     i += 1
+
+# nums = [1, 3, 13, 45, 65, 77, 89, 98, 100]
+
+# idx = 0
+# while idx < len(nums) : # wap to print element from list using loop.
+#     print (nums[idx])
+#     idx += 1
+
+# i = 0
+# while i <= 10 :
+#     print(i)
+#     if(i == 5) :
+#         break
+#     i += 1
+# print("end of loop")
+
+# i = 0
+# while i <= 10 :
+#     if(i == 5) :
+#         i += 1
+#         continue # skip statment is used to skip the current iteration and move to the next iteration.
+
+#     print(i)
+#     i += 1
+
+# veggies = ["onion", "tomato", "garlic", "capsicum"]
+
+# for item in veggies : # for loop is used for sequencial traversal.
+#     print(item) # we can print the value of any data type without going in while loop.
+
+# nums = [1, 3, 6, 8, 0]
+
+# for el in nums :  # print element using for loop.
+#     print(el)
+
+
+# list = [12, 37, 46, 89, 98]
+
+# for item in list :
+#     print(item)    # print element using for loop with else statement.
+
+# else:
+#     print("end")
+
+
+# list = [1, 34, 45, 67, 78, 90]
+
+# for el in list :
+#     print(el)
+
+
+# tuple = (1, 12, 23, 24, 56, 67, 78, 68, 89, 99)
+# x = 68
+
+# idx = 0
+# for el in tuple :
+#     if (el == x) :
+#         print("element found at idx :", idx)
+#         break
+
+#     idx += 1

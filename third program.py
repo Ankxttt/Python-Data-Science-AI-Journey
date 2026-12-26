@@ -109,6 +109,9 @@
 # marks = [81, 82, 62, 91, 78, 28]
 # print(marks[-5 : -1]) #negative slicing in list
 
+# marks =[28, 59, 39, 36]
+# print(marks[ 2: len(marks)])
+
 
 # marks = [28, 18, 48, 26]
 # marks.append(45) # adding element at the end of the list
@@ -143,6 +146,11 @@
 # list.pop(4)  #remove element from specific position
 # print(list)
 
+# movies1 = []
+# movies = input("enter the favourite movie :")
+# movies1.append(movies)
+# print(movies1)
+
 # tup = (1,)
 # print(tup) #assign value as a tupple
 
@@ -176,6 +184,14 @@
 
 # print(Movies)
 
+# num = [12 ,45, 12]
+# copy_num = num.copy()
+# copy_num.reverse()
+# if num == copy_num:
+#     print("list is palindrome")
+# else:
+#     print("not palindrome")
+
 # list1 = [1, 2, 1,]
 
 # copy_list1 = list.copy(list1)
@@ -190,13 +206,9 @@
 
 # print(grade.count("a"))
 
-
-# list = ["a", "b", "b", "a", "c"]
-# list.sort() # sort element from ascending to descending order and save in list
-# print(list)
-# print(type(list))
-
-# list = []
+# grade = ["A", "B", "C", "D", "A", "C", "A", "B"]
+# grade.sort()
+# print(grade)
 
 # list1 = (input("enter the value of a: "))
 # list2 = (input("enter the value of b: "))
@@ -230,6 +242,7 @@
 # Movie = (input("enter the second movie"))
 # Movie = (input("enter the third movie"))
 
+#EX: working with dictionary
 # student = {
 #     ("name") : "ankit kumar",
 #     ("age") : "18",
@@ -244,6 +257,68 @@
 
 # print(info)
 # print(type(info))
+
+# name = {
+#     "name" : "ankit kumar",
+#     "age" : 19,
+#     "branch" : "cse", 
+#     "stack" : "python",
+#     }
+# print(name)
+
+# info = {
+#     "name" : "javis",
+#     "code base" : "python",
+#     "version" : "3.11",
+#     "stack" :{                            # nested dictionary
+#         "machine learning" : "skit-learn",
+#         "deep learning" : "pytorch",
+#     }
+# }
+# print(info)
+# print(info["stack"])
+# print(list(info.keys()))
+# print(tuple(info.values()))
+
+# dict = {
+#     "table" : ["a piece of furniture","a list of facts&figure"],
+#     "cat" : "a small animal",
+# }
+# print(dict["table"])
+# print(dict.get("table"))
+
+# dict = {}
+# n = int(input("physics :"))
+# dict.update({"physics" : n})
+
+# n = int(input("chem :"))
+# dict.update({"chem" : n})
+
+# n = int(input("maths :"))
+# dict.update({"maths" : n})
+
+# print(dict)
+# name = {
+#     "name" : "ankit",
+#     "age" : "19",
+#     "branch" : "computer"
+# }
+
+# print(name.items())
+#print(name.get(branch))  # both return same value but if we change them,it will print none and other raise error.
+#print(name[branch])
+#ex: when you want to store same type of values in set :
+# value = {
+#     ("float",9.0),  # we ca store them as tupple with string or as a string.
+#     ("int", 9),
+# }
+# print(value)
+
+# value = {
+#     "9", "9.0",
+# }
+# print(value)
+
 
 # while True :
 #     print("hello world")
@@ -452,6 +527,9 @@
 
 #     idx += 1
 
+# a = (0, 5, 0, 0, 2, 0,)
+# n = a.count(0)
+# print(n)
 
 # wap to create a simple calculator using conditional statement and input function.
 # a = (input("enter the first value :"))
@@ -492,6 +570,7 @@
 # for el in val :
 #     if(el == x) :
 #         print("element found at idx :", idx)
+#         break
 #     else :
 #         print("finding...")
 #         idx += 1
@@ -571,7 +650,6 @@
 #     return(a*b)
 
 # cal_product(2)
-
 
 # name = ["ankit", "raju", "arvind", "ranjay", "rahul", "rohit"]
 
@@ -750,8 +828,7 @@
 
 # print(movies)
 
-# list1 =
-# list2 = 
+# list1 = [12, 45, 56, 47]
 
 # copy_list1 = list1.copy()
 # copy_list1.reverse()
