@@ -400,6 +400,98 @@
 # flattend = [num for row in Matrix for num in row]  # Flattending 2D list.
 # print(flattend)
 
+# num = [[1, 4, 5], [3, 7, 9], [20, 49, 59]]
+# flattend = []
+
+# number = [[12, 34],
+#           [65, 46], 
+#           [57, 23], 
+#           [67, 32], 
+#           [47, 68]
+# ]
+#EX
+# flatt_list = []
+# for row in number:
+#     for num in row:
+#         flatt_list.append(num)
+            
+# print(flatt_list)
+#EX
+# for i in range(3):
+#     for j in range(4):  # nested loop
+#         print(i,j)
+        
+
+# print("all completed")
+#EX
+# val = [[23, 45], [35, 78], [94, 78]]
+
+# flatt_list = []
+
+# for list in val:                 # list is outer list which cover the total 3 inner list and execute iteration for each inner list.
+#     for num in list:                # num is every single element from each row selected by outer list for iteration.
+#         flatt_list.append(num)        # inner loop execute every iteration before the outer loop move to their next iteration.
+#                                    # then, every single element will append to the empty list after each iteration.
+
+# print(flatt_list)
+#EX
+# for i in range(3):
+#     print("python")
+
+#     for j in range(2):   # inner loop executed 
+#         print("ai")
+
+#         print("completed")  # if print function is inside the the outer loop, it will execute after every iterations of outer loop. 
+
+#EX:
+# for i in range(2):
+#     print("A")
+
+#     for j in range(3):
+#         print("B")
+#EX
+# numbers = [
+#     [2, 4, 6],
+#     [8, 10],
+#     [12, 14, 16, 18]
+# ]
+
+# flatt_list = []
+
+# for row in numbers:
+#     for num in row:
+#         flatt_list.append(num)
+#         print(num * 2)
+        
+
+# print(flatt_list)
+#EX
+# numbers = [
+#     [1, 2],
+#     [3, 4, 5]
+# ]
+
+# for row in numbers:
+#     print("New row")
+
+#     for num in row:
+#         print(num)
+#EX
+# numbers = [
+#     [10, 20, 30],
+#     [40, 50],
+#     [60]
+# ]
+
+# flat_list = []
+
+# for row in numbers:
+#     for num in row:
+#         flat_list.append(num)
+
+# print(flat_list)
+
+
 # dictionary comprehension:
 # square = {x : x * x for x in range(1,11)}    # key:value for item in iterables.
 # print(square)
@@ -563,19 +655,19 @@
 
 # print("End of program")  # this will help to make our program to always run and avoid the program hault/stopness.
 # using an finally with try and except block:
-# try:
-#     num = int(input("enter the no :"))
-#     a = [1, 4]
-#     print(a[num])
+try:
+    num = int(input("enter the no :"))
+    a = [1, 4]
+    print(a[num])
 
-# except ValueError:
-#     print("there is an value error.")
+except ValueError:
+    print("there is an value error.")
 
-# except IndexError:
-#     print("there is an index error.")
+except IndexError:
+    print("there is an index error.")
 
-# finally:  # this block is always executed whether error occurred or not, it also used to cleanup the code, no matter what happens,but at end what we have to do is more important.
-#     print("end of program.")
+finally:  # this block is always executed whether error occurred or not, it also used to cleanup the code, no matter what happens,but at end what we have to do is more important.
+    print("end of program.")
 #Ex: why we use finally block , we can print anything at the end , but when we put the try,except block in function, it will not print, that's why we use finally block to cleanup the code and doing concluding task.
 # try:
 
