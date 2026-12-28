@@ -178,6 +178,11 @@
 # vote = ("yes", "no") [age <= 18]
 # print(vote)
 
+#EX: practice with loop, nested loop, while loop.
+
+# for i in range(5):
+#     print("hello")
+
 # while True :
 #     print("hello world")
 
@@ -188,21 +193,29 @@
 
 # print("loop ended")
 
-# i = 5
-# while i < 6 :
+# i = 1
+# while i <= 5 :
 #     print("hello")
-#     i -= 1
+#     i += 1
 
 # print("loop ended")
+
+# list = []
+# for i in range(1, 101):
+#     if i % 3 == 0:           # we can perform this too but loop make the program much easier.
+#         list.append(i)
+        
+# print(list)
 
 # count = 1
 # while count <= 100 :   #wap to print no. from 1 to 100.
 #     print(count)
 #     count += 1
 
+# num = int(input("enter the no :"))
 # i = 1
 # while i <= 10 :
-#     print(3 * i) # wap to print multplication of 3.
+#     print(num * i) # wap to print multplication of 3.
 #     i += 1
 
 # i = 100
@@ -211,6 +224,12 @@
 #     i -= 1
 
 # nums = [1, 3, 5, 9, 29, 68, 92, 100]
+
+# i = 0
+# while i < len(nums):
+#     print(nums[i])
+#     i += 1 
+
 
 # idx = 0
 # while idx < len(nums):  # wap to to print the element from the list while using the loop. 
@@ -232,13 +251,12 @@
 #     i += 1
 
 # nums = (1, 23, 45, 56, 78, 98, 100)
-
 # x = 56
 
 # i = 0 
 # while i < len(nums) :
 #     if(nums[i] == x):
-#         print("element found at idx :", i) # wap to find the element from the tupple using loop.
+#         print("element found at idx :", i)# wap to find the element from the tupple using loop.
 #     else :
 #         print("finding...")
 
@@ -355,9 +373,8 @@
 
 # nums = [1, 3, 6, 8, 0]
 
-# for el in nums :  # print element using for loop.
+# for el in nums: # print element using for loop.
 #     print(el)
-
 
 # list = [12, 37, 46, 89, 98]
 
@@ -373,6 +390,11 @@
 # for el in list :
 #     print(el)
 
+# num = int(input("enter the number :"))
+
+# for i in range(1, 11):   # wap to print multiplication of n number with range function.
+#     print(num * i)
+
 
 # tuple = (1, 12, 23, 24, 56, 67, 78, 68, 89, 99)
 # x = 68
@@ -384,3 +406,49 @@
 #         break
 
 #     idx += 1
+#EX:
+# num = int(input("enter the number :"))
+
+# sum = 0
+# for i in range(1, num+ 1):    # wap to find the sum of n natural no. with for loop
+#     sum += i
+
+# print(sum)
+
+# n= 7
+# sum = 0
+# i = 1
+
+# while i <= n:    # same program performed by using while loop.
+#     sum += i
+#     i += 1
+
+# print(sum)  
+#EX:
+# n = int(input("enter the number :"))
+# fact = 1
+
+#EX:
+# for i in range(1, n + 1):   # wap to find factorial of n number by for loop.
+#     fact *= i
+
+# print(fact)
+
+# n = int(input("enter the number :"))
+# fact = 1
+# i = 1
+
+# while i <= n:             # wap to find factorial of n no. with while loop.
+#     fact *= i
+#     i += 1
+    
+# print(fact)
+
+num = [12, 34, 56, 68, 32, 25, 68, 35]
+
+count = 0
+while count < (len(num)):
+    print(count)
+    count+=1
+
+

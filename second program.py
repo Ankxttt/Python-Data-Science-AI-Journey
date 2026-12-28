@@ -396,9 +396,22 @@
 # print(upper_words)
 
 # list comprehension with nested list comprehension:
-# Matrix = [[1,2], [3, 4], [5, 6], [7, 8]]
+matrix = [[1,2], [3, 4], [5, 6], [7, 8]]
 # flattend = [num for row in Matrix for num in row]  # Flattending 2D list.
 # print(flattend)
+flatt_list = []
+
+for row in matrix:
+    for num in row:
+        flatt_list.append(num)
+        print(flatt_list)
+
+print(flatt_list)
+
+
+
+
+
 
 # num = [[1, 4, 5], [3, 7, 9], [20, 49, 59]]
 # flattend = []
@@ -435,11 +448,11 @@
 
 # print(flatt_list)
 #EX
-# for i in range(3):
+# for i in range(3):  # outer loop execute its iteration for times.
 #     print("python")
 
-#     for j in range(2):   # inner loop executed 
-#         print("ai")
+#     for j in range(2):   # inner loop execute completely for every iteration of outer loop and it complete its all iteration before
+#         print("ai")        outer loop move to the next iteration.
 
 #         print("completed")  # if print function is inside the the outer loop, it will execute after every iterations of outer loop. 
 
@@ -655,19 +668,19 @@
 
 # print("End of program")  # this will help to make our program to always run and avoid the program hault/stopness.
 # using an finally with try and except block:
-try:
-    num = int(input("enter the no :"))
-    a = [1, 4]
-    print(a[num])
+# try:
+#     num = int(input("enter the no :"))
+#     a = [1, 4]
+#     print(a[num])
 
-except ValueError:
-    print("there is an value error.")
+# except ValueError:
+#     print("there is an value error.")
 
-except IndexError:
-    print("there is an index error.")
+# except IndexError:
+#     print("there is an index error.")
 
-finally:  # this block is always executed whether error occurred or not, it also used to cleanup the code, no matter what happens,but at end what we have to do is more important.
-    print("end of program.")
+# finally:  # this block is always executed whether error occurred or not, it also used to cleanup the code, no matter what happens,but at end what we have to do is more important.
+#     print("end of program.")
 #Ex: why we use finally block , we can print anything at the end , but when we put the try,except block in function, it will not print, that's why we use finally block to cleanup the code and doing concluding task.
 # try:
 
