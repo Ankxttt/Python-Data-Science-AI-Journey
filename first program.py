@@ -90,7 +90,7 @@
 # Marks = 82
 
 # if Marks >= 80:
-#     print("Passed...")   # nesting in which we can pass if condition within if condition.
+#     print("Passed...")   # nesting if in which we can pass if condition within if condition.
 #     if Marks <=30:
 #         print("fail...")
 
@@ -420,15 +420,13 @@
 # i = 1
 
 # while i <= n:    # same program performed by using while loop.
-#     sum += i
+#     sum += i      # (sum = sum+1)
 #     i += 1
 
 # print(sum)  
 #EX:
 # n = int(input("enter the number :"))
 # fact = 1
-
-#EX:
 # for i in range(1, n + 1):   # wap to find factorial of n number by for loop.
 #     fact *= i
 
@@ -444,11 +442,37 @@
     
 # print(fact)
 
-num = [12, 34, 56, 68, 32, 25, 68, 35]
+# num = [12, 34, 56, 68, 32, 25, 68, 35]
 
-count = 0
-while count < (len(num)):
-    print(count)
-    count+=1
+# count = 0
+# while count < (len(num)):   # to find the index
+#     print(count)
+#     count+=1
 
+# num = [12, 34, 64, 56, 34, 88, 45, 78]
 
+# i = 0
+# for i in num:         # for loop
+#     print(i) 
+# i = 0
+# while i < len(num):    # using while loop
+#     print(num[i])
+#     i += 1
+
+# n = int(input("enter the no :"))
+
+# for i in range(1, 11):
+#     print(n * i)
+
+# l = ["Rahul", "Sachin", "Suraj", "Sanjeev"]
+
+# for i in l:
+#     if(i.startswith("S")):
+#         print("hello", i)
+
+# n = int(input("enter the no:"))
+# fact = 1
+# for i in (1, n + 1):
+#     fact  = fact * i
+
+# print(fact)

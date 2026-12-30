@@ -396,22 +396,17 @@
 # print(upper_words)
 
 # list comprehension with nested list comprehension:
-matrix = [[1,2], [3, 4], [5, 6], [7, 8]]
+# matrix = [[1,2], [3, 4], [5, 6], [7, 8]]
 # flattend = [num for row in Matrix for num in row]  # Flattending 2D list.
 # print(flattend)
-flatt_list = []
+# flatt_list = []
 
-for row in matrix:
-    for num in row:
-        flatt_list.append(num)
-        print(flatt_list)
+# for row in matrix:
+#     for num in row:
+#         flatt_list.append(num)
+        
 
-print(flatt_list)
-
-
-
-
-
+# print(flatt_list)
 
 # num = [[1, 4, 5], [3, 7, 9], [20, 49, 59]]
 # flattend = []

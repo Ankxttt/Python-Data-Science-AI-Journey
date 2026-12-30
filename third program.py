@@ -307,6 +307,28 @@
 # print(name.items())
 #print(name.get(branch))  # both return same value but if we change them,it will print none and other raise error.
 #print(name[branch])
+
+#EX: practice set
+# n = set()
+# num = int(input("enter the numbrer1: "))
+# n.add(num)
+# num = int(input("enter the numbrer2: "))
+# n.add(num)
+# num = int(input("enter the numbrer3: "))
+# n.add(num)
+# num = int(input("enter the numbrer4: "))
+# n.add(num)
+# num = int(input("enter the numbrer5: "))
+# n.add(num)
+# num = int(input("enter the numbrer6: "))
+# n.add(num)
+# num = int(input("enter the numbrer7: "))
+# n.add(num)
+# num = int(input("enter the numbrer8: "))
+# n.add(num)
+
+# print(n)
+
 #ex: when you want to store same type of values in set :
 # value = {
 #     ("float",9.0),  # we ca store them as tupple with string or as a string.
