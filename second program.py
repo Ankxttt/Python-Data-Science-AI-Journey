@@ -349,6 +349,14 @@
 #     json.dump(data, jsonfile, indent=4)
 
 #     print("csv converted into json successfully...")
+#EX:
+# name = "ankit"
+# age = 19
+# a = f"my name is {name} and i am {age} years old."
+# print(a)
+
+# b = f"sum of 24 and 56 is {24 + 56}"
+# print(b)
 
 # practice list , dictionary, set comprehensions:
 
@@ -504,6 +512,10 @@
 # square = {x : x * x for x in range(1,11)}    # key:value for item in iterables.
 # print(square)
 
+# dict1 = {"a" : 45, "b" : 67, "c" : 89, "D" : 90}
+# print({keys.lower() : dict1.get(keys.lower(), 0) + dict1.get(keys.upper(), 0) for keys in dict1.keys()})
+
+
 #using f-string with if condition in dictionary comprehension:
 # dict1 = {i : f"items{i}" for i in range(1,11) if i % 2 == 0}
 # print(dict1)
@@ -557,7 +569,12 @@
 # square = lambda x: x**2
 # print(square(19))
 
-# using if-else or ternaary operator with lambda function:
+# def sum(fix, value):
+#     return 5, fix(value)
+
+# print(sum(lambda x: x + 10, 5))
+
+# using if-else or ternary operator with lambda function:
 # vote = lambda age: "eligible" if age >= 18 else "not eligible"  # we can use single line if/else expression with lambda function.
 # print(vote(18))
 #Ex2:
@@ -567,7 +584,7 @@
 # using lambda function with map() function:
 # numbers = [1, 4, 5, 3, 8, 12]
 # value = map(lambda x: x * x, numbers)  # suppose i want to print the square of all given no. in list with the help of map().
-# print(list(value))      # we use list to represent the transformed element because it doesn't directly the list, it return special map object.
+# print(list(value))      # we use list to represent the transformed element because it doesn't represent directly the list, it return special map object.
 
 #Ex2: print dobule of given no. in list using map() with lambda function:
 # value = [1, 4, 5, 8, 2, 5, 2]
@@ -622,6 +639,26 @@
 # students.sort(key = lambda students : students[1], reverse=True)   # it sort the list in reverse order.
 # print(students)
 
+#EX: match case statement in python:
+day = int(input("enter the day no:"))
+
+match day:
+    case 1:
+        print("monday")
+    case 2:
+        print("tuesday")
+    case 3:
+        print("wednesday")
+    case 4:
+        print("thursday")
+    case 5:
+        print("friday")
+    case 6:
+        print("saturday")
+    case 7:
+        print("sunday")
+    case _:
+        print("invalid day no.")
 # practice with Exception handling using try(), except(), else(), finally:
 # Now we write an normal program to print the table of any no:
 # but i think there is an error in my first 10 to 12 line of code, so i put it into a try block and it help to catch the error and except block will be executed.

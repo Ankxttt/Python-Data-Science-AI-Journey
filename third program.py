@@ -549,9 +549,9 @@
 
 #     idx += 1
 
-# a = (0, 5, 0, 0, 2, 0,)
-# n = a.count(0)
-# print(n)
+a = (0, 5, 0, 0, 2, 0,)
+n = a.count(0)
+print(n)
 
 # wap to create a simple calculator using conditional statement and input function.
 # a = (input("enter the first value :"))

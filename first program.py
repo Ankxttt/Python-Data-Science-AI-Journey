@@ -67,7 +67,9 @@
 #     if num >= 10:
 #         print("greater :", num)
 #         greater.append(num)
+# print(greater)
 
+# numbers = [12, 45, 56, 67, 35, 67, 34]
 # count = 0
 
 # for num in numbers:
@@ -476,3 +478,42 @@
 #     fact  = fact * i
 
 # print(fact)
+
+# for i in range(4):
+#     for j in range(4 - i - 1):
+#         print(" ", end=" ")
+
+#     for k in range(i + 1):
+#         print("*", end=" ")
+
+#     print()    
+
+# for  i in range(5):
+#     for j in range(i + 1):
+#         print("*", end=" ")
+#     print()
+
+# n = int(input("enter the no:"))
+
+# for i in range(1, n+1):
+#     for j in range(n-i-1):
+#         print(" ", end=" ")
+
+#     for k in range(i + 1):
+#         print("*", end=" ")
+
+#     print()
+
+# name = "lowleveloptimizedbackendcprogramming"
+
+# for i in name:                       # for loop iterates over string.
+#     print(i)
+#     if(i == "c"):
+#         print("repeated", i)
+
+colors = ["red", "green", "blue", "yellow", "black"]
+
+for color in colors:
+    print(color)
+    for i in color:
+        print(i)
